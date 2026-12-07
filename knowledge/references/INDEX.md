@@ -16,7 +16,7 @@ Aggiungi qui gli autori che vuoi studiare, con note sul perché ti interessano.
 | Alex Estner | linkedin.com/in/alexander-estner | GTM strategy execution — nessun dato esistente | Sì (apr 2026) | ✓ |
 | Douwe Wester | linkedin.com/in/douwewester | GTM, post testuali — placeholder nel carousel skill | Sì (apr 2026) | ✓ |
 | Anthony Pierri | linkedin.com/in/anthonypierri | Positioning B2B + homepage — già in saas-homepage-analyzer skill, qui pattern LinkedIn | Sì (apr 2026) | ✓ |
-| April Dunford | linkedin.com/in/aprildunford | Positioning B2B, architetture multi-product — fonte primaria del metodo (pillar architetture) | No — solo radar | ✓ |
+| April Dunford | linkedin.com/in/aprildunford | Positioning B2B, architetture multi-product — fonte primaria del metodo (pillar architetture) | Solo fonti lunghe (dic 2026, `april-dunford/notes.md`) | ✓ |
 | Rob Kaminski | linkedin.com/in/heyrobk | Positioning & messaging B2B (Fletch) — fonte framework H1/homepage, contenuti visual | No — solo radar | ✓ |
 
 **Radar settimanale** = letto ogni lunedì dalla skill `content-cockpit` (Fase 5, report su Google Doc).
