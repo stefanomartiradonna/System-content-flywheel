@@ -513,6 +513,8 @@ def candidati_feed(url):
     base = url.rstrip("/")
     if u.netloc.endswith("substack.com") and u.path.startswith("/@"):
         return []   # profilo personale: non e' una pubblicazione, nessun feed
+    if "format=rss" in u.query:
+        return [url]   # Squarespace: l'indirizzo in watchlist e' gia' il feed
     for c in (base + "/feed", origine + "/feed", origine + "/rss", origine + "/rss.xml",
               origine + "/feed.xml", origine + "/index.xml"):
         if c not in cand:
